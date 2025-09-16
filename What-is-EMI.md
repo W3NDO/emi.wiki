@@ -1,0 +1,1 @@
+EMI stands for enhanced media interface. It is a Jellyfin/Plex like experience built on Elixir. 
